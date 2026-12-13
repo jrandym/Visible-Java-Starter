@@ -26,5 +26,5 @@ public class Sketch extends PApplet {
     }
 
     // Custom Functions
-    
+
 }
